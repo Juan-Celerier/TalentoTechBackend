@@ -1,0 +1,90 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Mariana López",
+      "email": "admin@libreria.com",
+      "password": "$2b$10$8G4E.3RPbuh4O6M44m8G2uvClcNpCDjRzcFYk/dBYItmf6mCuka7m",
+      "rol": "admin",
+      "ubicacion": "Córdoba Capital",
+      "experiencia": "Gerente de Tienda"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Ruiz",
+      "email": "carlos.ruiz@hotmail.com",
+      "password": "$2b$10$I5oM6tq1c4lQI28tLa9Pcu8.xfbhkf0y.s00IVEGlDWu9RJUxLDBW",
+      "rol": "user",
+      "ubicacion": "Rosario",
+      "experiencia": "Lector ávido"
+    },
+    {
+      "id": 3,
+      "nombre": "Sofía Martinez",
+      "email": "sofia.dev@tech.com",
+      "password": "$2b$10$cPtxInjiw/FwtiJy2wtCkOpnkP83VkQxOt01FF1/YXsQhuWBVAR5C",
+      "rol": "user",
+      "ubicacion": "Mendoza",
+      "experiencia": "Estudiante"
+    },
+    {
+      "id": 4,
+      "nombre": "Librería Central",
+      "email": "contacto@libros.com",
+      "password": "$2b$10$vd4kBOLVasri3AYwnDEf9uUgQ4DhJKctpUSeLa8P2ZdFvLoUDbk.6",
+      "rol": "admin",
+      "ubicacion": "Buenos Aires",
+      "experiencia": "Venta mayorista"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Harry Potter y la Piedra Filosofal",
+      "precio": 22000,
+      "stock": 50,
+      "categoria": "Fantasía",
+      "descripcion": "El inicio de la saga mágica de J.K. Rowling. Edición especial tapa dura."
+    },
+    {
+      "id": 2,
+      "nombre": "Hábitos Atómicos",
+      "precio": 18500,
+      "stock": 35,
+      "categoria": "Autoayuda",
+      "descripcion": "Un método sencillo y comprobado para desarrollar buenos hábitos y eliminar los malos."
+    },
+    {
+      "id": 3,
+      "nombre": "Introducción a los Algoritmos (Cormen)",
+      "precio": 120000,
+      "stock": 5,
+      "categoria": "Programación",
+      "descripcion": "La biblia de los algoritmos y estructuras de datos. Esencial para ingeniería."
+    },
+    {
+      "id": 4,
+      "nombre": "El Principito",
+      "precio": 9500,
+      "stock": 100,
+      "categoria": "Infantil",
+      "descripcion": "Un cuento clásico de Antoine de Saint-Exupéry que encanta a niños y adultos."
+    },
+    {
+      "id": 5,
+      "nombre": "Steve Jobs: La biografía",
+      "precio": 35000,
+      "stock": 12,
+      "categoria": "Biografía",
+      "descripcion": "La biografía exclusiva del fundador de Apple, escrita por Walter Isaacson."
+    },
+    {
+      "id": 6,
+      "nombre": "JavaScript: The Good Parts",
+      "precio": 28000,
+      "stock": 8,
+      "categoria": "Programación",
+      "descripcion": "Una inmersión profunda en las partes más potentes del lenguaje JavaScript."
+    }
+  ]
+}
